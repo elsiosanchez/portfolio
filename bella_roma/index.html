@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Trattoria Bella Roma — Auténtica cocina italiana en el corazón de Nueva York. Pasta artesanal, pizzas al horno de leña y vinos selectos." />
+  <meta name="theme-color" content="#7a1f1f" />
+  <title>Trattoria Bella Roma · Auténtica Cocina Italiana en NYC</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lora:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            italian: {
+              red:   '#C8102E',
+              wine:  '#7a1f1f',
+              cream: '#FAF3E7',
+              olive: '#6B8E23',
+              gold:  '#C9A227',
+              dark:  '#1f1410',
+            }
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body:    ['Lora', 'serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="font-body bg-italian-cream text-italian-dark antialiased">
+
+  <!-- ============= NAV ============= -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-6 lg:px-10 py-4">
+      <a href="#home" class="flex items-center gap-3 group">
+        <span class="w-11 h-11 rounded-full bg-italian-red text-white flex items-center justify-center font-display text-xl font-bold shadow-lg group-hover:rotate-6 transition">BR</span>
+        <div class="leading-tight">
+          <p class="font-display text-xl text-italian-wine font-semibold">Bella Roma</p>
+          <p class="text-[10px] tracking-[0.3em] uppercase text-italian-gold">Trattoria · 1987</p>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 font-medium text-italian-dark/90">
+        <a href="#home" class="nav-link">Inicio</a>
+        <a href="#about" class="nav-link">Nosotros</a>
+        <a href="#services" class="nav-link">Servicios</a>
+        <a href="#menu" class="nav-link">Menú</a>
+        <a href="#reviews" class="nav-link">Reseñas</a>
+        <a href="#contact" class="nav-link">Contacto</a>
+      </nav>
+
+      <a href="#contact" class="hidden lg:inline-flex items-center gap-2 bg-italian-red hover:bg-italian-wine text-white px-5 py-2.5 rounded-full font-medium transition shadow-md hover:shadow-xl">
+        <i class="fa-solid fa-utensils"></i> Reservar
+      </a>
+
+      <button id="hamburger" class="lg:hidden text-italian-wine text-2xl" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="lg:hidden hidden bg-italian-cream/98 backdrop-blur border-t border-italian-wine/10">
+      <nav class="flex flex-col px-6 py-4 space-y-3 text-italian-wine font-medium">
+        <a href="#home" class="mobile-link">Inicio</a>
+        <a href="#about" class="mobile-link">Nosotros</a>
+        <a href="#services" class="mobile-link">Servicios</a>
+        <a href="#menu" class="mobile-link">Menú</a>
+        <a href="#reviews" class="mobile-link">Reseñas</a>
+        <a href="#contact" class="mobile-link">Contacto</a>
+        <a href="#contact" class="bg-italian-red text-white text-center py-3 rounded-full">Reservar mesa</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============= HERO ============= -->
+  <section id="home" class="relative min-h-screen flex items-center overflow-hidden">
+    <div class="absolute inset-0 hero-bg"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/20"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 pt-32 pb-20 grid lg:grid-cols-2 gap-12 items-center w-full">
+      <div data-aos="fade-right" data-aos-duration="900">
+        <p class="text-italian-gold tracking-[0.4em] uppercase text-sm mb-5 flex items-center gap-3">
+          <span class="h-px w-10 bg-italian-gold"></span> Benvenuti a Bella Roma
+        </p>
+        <h1 class="font-display text-white text-5xl md:text-6xl lg:text-7xl leading-tight font-semibold">
+          El sabor de
+          <span class="italic text-italian-gold">Italia</span><br>
+          en cada bocado
+        </h1>
+        <p class="mt-6 text-white/85 text-lg max-w-xl leading-relaxed">
+          Cocina tradicional toscana, pasta hecha a mano cada mañana y pizzas horneadas en horno de leña. Una experiencia que viaja desde Roma hasta el corazón de Nueva York.
+        </p>
+
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="#menu" class="btn-primary">
+            <i class="fa-solid fa-pizza-slice"></i> Ver el Menú
+          </a>
+          <a href="#contact" class="btn-outline">
+            <i class="fa-regular fa-calendar"></i> Reservar Mesa
+          </a>
+        </div>
+
+        <div class="mt-12 flex items-center gap-8 text-white/80">
+          <div>
+            <p class="font-display text-3xl text-italian-gold">35+</p>
+            <p class="text-xs uppercase tracking-widest">Años</p>
+          </div>
+          <div class="h-10 w-px bg-white/20"></div>
+          <div>
+            <p class="font-display text-3xl text-italian-gold">120+</p>
+            <p class="text-xs uppercase tracking-widest">Platillos</p>
+          </div>
+          <div class="h-10 w-px bg-white/20"></div>
+          <div>
+            <p class="font-display text-3xl text-italian-gold">4.9★</p>
+            <p class="text-xs uppercase tracking-widest">Rating</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden lg:block" data-aos="fade-left" data-aos-duration="1100">
+        <div class="relative">
+          <div class="absolute -top-6 -left-6 w-72 h-72 bg-italian-red/30 rounded-full blur-3xl"></div>
+          <div class="absolute -bottom-8 -right-8 w-72 h-72 bg-italian-gold/30 rounded-full blur-3xl"></div>
+          <div class="relative bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-8 shadow-2xl">
+            <div class="flex items-center gap-4 mb-6">
+              <i class="fa-solid fa-award text-italian-gold text-3xl"></i>
+              <div>
+                <p class="text-white font-display text-xl">Plato del Día</p>
+                <p class="text-white/70 text-sm">Recomendación del Chef</p>
+              </div>
+            </div>
+            <h3 class="text-white font-display text-3xl mb-2">Tagliatelle al Tartufo</h3>
+            <p class="text-white/80 mb-6">Pasta fresca, mantequilla noisette, parmesano reggiano 24 meses y láminas de trufa negra umbra.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-italian-gold font-display text-3xl">$28.50</span>
+              <a href="#menu" class="text-white hover:text-italian-gold transition">Ver más <i class="fa-solid fa-arrow-right ml-2"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/80 hover:text-italian-gold animate-bounce">
+      <i class="fa-solid fa-chevron-down text-2xl"></i>
+    </a>
+  </section>
+
+  <!-- ============= ABOUT ============= -->
+  <section id="about" class="py-24 bg-italian-cream">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-16 items-center">
+      <div data-aos="fade-right">
+        <div class="relative">
+          <div class="aspect-square rounded-3xl overflow-hidden shadow-2xl">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80" alt="Chef preparando pasta artesanal" class="w-full h-full object-cover" />
+          </div>
+          <div class="absolute -bottom-8 -right-4 lg:-right-8 bg-italian-red text-white p-6 rounded-2xl shadow-xl max-w-[220px]">
+            <i class="fa-solid fa-quote-left text-italian-gold text-2xl mb-2"></i>
+            <p class="font-display italic text-sm leading-relaxed">"La cocina es amor hecho visible."</p>
+            <p class="mt-3 text-xs tracking-widest uppercase opacity-80">— Nonna Lucia</p>
+          </div>
+        </div>
+      </div>
+
+      <div data-aos="fade-left">
+        <p class="text-italian-red tracking-[0.4em] uppercase text-xs mb-4">La Nostra Storia</p>
+        <h2 class="font-display text-4xl md:text-5xl text-italian-wine leading-tight mb-6">
+          Tres generaciones cocinando con el corazón
+        </h2>
+        <p class="text-italian-dark/80 leading-relaxed mb-5">
+          Desde 1987, la familia Romano ha llevado la auténtica tradición de la Toscana a la ciudad de Nueva York. Lo que comenzó como un pequeño rincón en Little Italy es hoy un referente de la cocina italiana en EE.UU.
+        </p>
+        <p class="text-italian-dark/80 leading-relaxed mb-8">
+          Cada receta es un homenaje a nuestras raíces: ingredientes importados directamente desde Italia, pasta hecha cada mañana y un horno de leña que jamás se apaga.
+        </p>
+
+        <div class="grid grid-cols-2 gap-6">
+          <div class="flex gap-4">
+            <i class="fa-solid fa-wheat-awn text-italian-gold text-2xl mt-1"></i>
+            <div>
+              <h4 class="font-display text-lg text-italian-wine">Pasta Fresca</h4>
+              <p class="text-sm text-italian-dark/70">Hecha cada amanecer</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <i class="fa-solid fa-fire text-italian-gold text-2xl mt-1"></i>
+            <div>
+              <h4 class="font-display text-lg text-italian-wine">Horno de Leña</h4>
+              <p class="text-sm text-italian-dark/70">Importado desde Nápoles</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <i class="fa-solid fa-leaf text-italian-gold text-2xl mt-1"></i>
+            <div>
+              <h4 class="font-display text-lg text-italian-wine">Ingredientes</h4>
+              <p class="text-sm text-italian-dark/70">100% importados</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <i class="fa-solid fa-wine-glass text-italian-gold text-2xl mt-1"></i>
+            <div>
+              <h4 class="font-display text-lg text-italian-wine">Vinos Selectos</h4>
+              <p class="text-sm text-italian-dark/70">Bodega de 200+ etiquetas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= SERVICES ============= -->
+  <section id="services" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+        <p class="text-italian-red tracking-[0.4em] uppercase text-xs mb-4">I Nostri Servizi</p>
+        <h2 class="font-display text-4xl md:text-5xl text-italian-wine">Una experiencia, varias formas de disfrutarla</h2>
+        <div class="w-20 h-1 bg-italian-gold mx-auto mt-6"></div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" id="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============= MENU ============= -->
+  <section id="menu" class="py-24 bg-italian-cream relative overflow-hidden">
+    <div class="absolute inset-0 opacity-[0.04] bg-[url('https://www.transparenttextures.com/patterns/cream-paper.png')]"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="text-center max-w-2xl mx-auto mb-12" data-aos="fade-up">
+        <p class="text-italian-red tracking-[0.4em] uppercase text-xs mb-4">Il Menù</p>
+        <h2 class="font-display text-4xl md:text-5xl text-italian-wine">Nuestros Platillos</h2>
+        <p class="mt-4 text-italian-dark/70">Sabores tradicionales preparados con técnica e ingredientes premium.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="flex flex-wrap justify-center gap-3 mb-12" id="menu-filters" data-aos="fade-up"></div>
+
+      <!-- Grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="menu-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============= REVIEWS ============= -->
+  <section id="reviews" class="py-24 bg-italian-wine text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/black-paper.png')]"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+        <p class="text-italian-gold tracking-[0.4em] uppercase text-xs mb-4">Testimonianze</p>
+        <h2 class="font-display text-4xl md:text-5xl">Lo que dicen nuestros clientes</h2>
+        <div class="flex items-center justify-center gap-2 mt-5 text-italian-gold text-xl">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <span class="ml-2 text-white/90 font-display text-lg" id="avg-rating">4.9/5</span>
+          <span class="text-white/60 text-sm">· <span id="total-reviews">0</span> reseñas</span>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6 mb-16" id="reviews-grid"></div>
+
+      <!-- Comment form -->
+      <div class="max-w-3xl mx-auto bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 md:p-10" data-aos="fade-up">
+        <h3 class="font-display text-2xl md:text-3xl mb-2">Comparte tu experiencia</h3>
+        <p class="text-white/70 mb-6">Tu opinión nos ayuda a seguir mejorando.</p>
+
+        <form id="review-form" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm text-white/80 mb-2">Tu nombre</label>
+              <input required name="name" type="text" placeholder="Mario Rossi"
+                class="w-full bg-white/10 border border-white/20 focus:border-italian-gold focus:bg-white/15 text-white placeholder-white/40 rounded-xl px-4 py-3 outline-none transition" />
+            </div>
+            <div>
+              <label class="block text-sm text-white/80 mb-2">Email <span class="text-white/40">(opcional)</span></label>
+              <input name="email" type="email" placeholder="mario@email.com"
+                class="w-full bg-white/10 border border-white/20 focus:border-italian-gold focus:bg-white/15 text-white placeholder-white/40 rounded-xl px-4 py-3 outline-none transition" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm text-white/80 mb-2">Tu calificación</label>
+            <div class="flex gap-2 text-3xl" id="rating-stars">
+              <i class="fa-regular fa-star cursor-pointer hover:text-italian-gold transition" data-value="1"></i>
+              <i class="fa-regular fa-star cursor-pointer hover:text-italian-gold transition" data-value="2"></i>
+              <i class="fa-regular fa-star cursor-pointer hover:text-italian-gold transition" data-value="3"></i>
+              <i class="fa-regular fa-star cursor-pointer hover:text-italian-gold transition" data-value="4"></i>
+              <i class="fa-regular fa-star cursor-pointer hover:text-italian-gold transition" data-value="5"></i>
+            </div>
+            <input type="hidden" name="rating" id="rating-input" value="0" />
+          </div>
+
+          <div>
+            <label class="block text-sm text-white/80 mb-2">Tu comentario</label>
+            <textarea required name="comment" rows="4" placeholder="Cuéntanos qué te pareció tu visita..."
+              class="w-full bg-white/10 border border-white/20 focus:border-italian-gold focus:bg-white/15 text-white placeholder-white/40 rounded-xl px-4 py-3 outline-none transition resize-none"></textarea>
+          </div>
+
+          <button type="submit"
+            class="w-full sm:w-auto bg-italian-gold hover:bg-italian-red text-italian-dark hover:text-white px-8 py-3.5 rounded-full font-medium transition shadow-lg flex items-center justify-center gap-2">
+            <i class="fa-regular fa-paper-plane"></i> Publicar Reseña
+          </button>
+
+          <p id="form-feedback" class="text-italian-gold hidden"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= CONTACT ============= -->
+  <section id="contact" class="py-24 bg-italian-cream">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-12 items-center">
+      <div data-aos="fade-right">
+        <p class="text-italian-red tracking-[0.4em] uppercase text-xs mb-4">Contattaci</p>
+        <h2 class="font-display text-4xl md:text-5xl text-italian-wine mb-8">Reserva tu mesa</h2>
+
+        <div class="space-y-5 text-italian-dark">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-italian-red text-white rounded-full flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <p class="font-display text-lg text-italian-wine">Dirección</p>
+              <p class="text-italian-dark/80">242 Mulberry St, Little Italy<br>New York, NY 10012, EE.UU.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-italian-red text-white rounded-full flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <p class="font-display text-lg text-italian-wine">Teléfono</p>
+              <p class="text-italian-dark/80">+1 (954) 261-3510</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-italian-red text-white rounded-full flex items-center justify-center flex-shrink-0">
+              <i class="fa-regular fa-clock"></i>
+            </div>
+            <div>
+              <p class="font-display text-lg text-italian-wine">Horario</p>
+              <p class="text-italian-dark/80">Lun – Jue: 12:00 – 22:30<br>Vie – Dom: 12:00 – 23:30</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-italian-red text-white rounded-full flex items-center justify-center flex-shrink-0">
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div>
+              <p class="font-display text-lg text-italian-wine">Email</p>
+              <p class="text-italian-dark/80">ciao@bellaroma-nyc.com</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex gap-3 mt-8">
+          <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-tripadvisor"></i></a>
+        </div>
+      </div>
+
+      <div data-aos="fade-left" class="bg-white rounded-3xl shadow-2xl p-8 md:p-10">
+        <h3 class="font-display text-2xl text-italian-wine mb-6">Solicita tu reserva</h3>
+        <form id="reservation-form" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input required type="text" placeholder="Nombre completo" class="form-field" />
+            <input required type="tel" placeholder="Teléfono" class="form-field" />
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input required type="date" class="form-field" />
+            <input required type="time" class="form-field" />
+          </div>
+          <select required class="form-field">
+            <option value="">Número de personas</option>
+            <option>1 persona</option>
+            <option>2 personas</option>
+            <option>3-4 personas</option>
+            <option>5-6 personas</option>
+            <option>7+ personas (grupo)</option>
+          </select>
+          <textarea rows="3" placeholder="Notas o solicitudes especiales (opcional)" class="form-field resize-none"></textarea>
+          <button type="submit" class="w-full bg-italian-red hover:bg-italian-wine text-white py-4 rounded-xl font-medium transition shadow-lg flex items-center justify-center gap-2">
+            <i class="fa-solid fa-utensils"></i> Confirmar Reserva
+          </button>
+          <p id="reservation-feedback" class="text-italian-olive text-center hidden"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= FOOTER ============= -->
+  <footer class="bg-italian-dark text-white/80 py-12">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 grid md:grid-cols-3 gap-8">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-11 h-11 rounded-full bg-italian-red text-white flex items-center justify-center font-display text-xl font-bold">BR</span>
+          <div>
+            <p class="font-display text-xl text-white">Bella Roma</p>
+            <p class="text-[10px] tracking-[0.3em] uppercase text-italian-gold">Trattoria · 1987</p>
+          </div>
+        </div>
+        <p class="text-sm leading-relaxed">Auténtica cocina italiana en el corazón de Little Italy, NYC. Una tradición familiar que cruzó el Atlántico.</p>
+      </div>
+
+      <div>
+        <h4 class="font-display text-lg text-white mb-4">Enlaces</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#about" class="hover:text-italian-gold transition">Nosotros</a></li>
+          <li><a href="#menu" class="hover:text-italian-gold transition">Menú</a></li>
+          <li><a href="#reviews" class="hover:text-italian-gold transition">Reseñas</a></li>
+          <li><a href="#contact" class="hover:text-italian-gold transition">Reservas</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display text-lg text-white mb-4">Newsletter</h4>
+        <p class="text-sm mb-4">Recibe nuestras novedades y eventos especiales.</p>
+        <form class="flex gap-2">
+          <input type="email" placeholder="tu@email.com" class="flex-1 bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm placeholder-white/40 focus:border-italian-gold outline-none" />
+          <button class="bg-italian-red hover:bg-italian-wine px-4 rounded-full transition"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 mt-10 pt-6 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-xs text-white/60 gap-2">
+      <p>&copy; <span id="year"></span> Trattoria Bella Roma. Tutti i diritti riservati.</p>
+      <p class="italic">Fatto con <i class="fa-solid fa-heart text-italian-red"></i> en Nueva York</p>
+    </div>
+  </footer>
+
+  <a href="#home" id="back-to-top" class="fixed bottom-6 right-6 w-12 h-12 bg-italian-red hover:bg-italian-wine text-white rounded-full shadow-lg flex items-center justify-center opacity-0 invisible transition-all z-50">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
